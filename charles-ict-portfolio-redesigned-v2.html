@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Charles Kihia Chege — ICT Assistant III, ICT support professional and digital literacy trainer based in Limuru, Kenya.">
+<meta name="theme-color" content="#0b1424">
+<title>Charles Kihia Chege | ICT Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1424;--navy2:#111f35;--panel:#172943;--ink:#172235;--muted:#64748b;--paper:#f6f8fc;--white:#fff;--cyan:#35d0c2;--blue:#4e83ff;--line:#e4eaf2;--gold:#f4b860;--radius:20px;--shadow:0 18px 55px rgba(17,31,53,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1120px,calc(100% - 44px));margin:auto}
+.navbar{position:sticky;top:0;z-index:20;background:rgba(11,20,36,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);color:white}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:800 1.08rem Manrope,sans-serif;letter-spacing:-.04em}.brand span{color:var(--cyan)}.nav-links{display:flex;align-items:center;gap:25px;font-size:.88rem;color:#c4cfdf}.nav-links a:hover{color:var(--cyan)}.nav-cta{padding:10px 17px;border:1px solid rgba(53,208,194,.55);border-radius:999px;color:var(--cyan)!important}.menu-btn{display:none;background:none;border:0;color:white;font-size:1.5rem}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 78% 35%,rgba(53,208,194,.14),transparent 27%),radial-gradient(circle at 10% 90%,rgba(78,131,255,.17),transparent 30%),linear-gradient(135deg,var(--navy),#122641 75%);color:white;padding:100px 0 88px}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent)}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-weight:700;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--cyan)}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.2}h1{font-size:clamp(2.8rem,6vw,5.1rem);letter-spacing:-.065em;margin:20px 0 14px;max-width:780px}h1 span{color:var(--cyan)}.hero-role{font-size:1.2rem;color:#c5d2e3;font-weight:600}.hero-copy{max-width:650px;color:#aebdd0;font-size:1.04rem;margin:22px 0 30px}.hero-actions{display:flex;flex-wrap:wrap;gap:13px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:999px;font-weight:700;font-size:.92rem;transition:.2s}.btn-primary{background:var(--cyan);color:#08202a}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 25px #35d0c244}.btn-outline{border:1px solid #61728a;color:white}.btn-outline:hover{border-color:var(--cyan);color:var(--cyan)}.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;color:#9eafc4;font-size:.88rem}.hero-meta strong{color:white}.visual{position:relative;min-height:340px;display:grid;place-items:center}.orbit{width:290px;height:290px;border:1px solid rgba(53,208,194,.38);border-radius:50%;position:relative;display:grid;place-items:center;box-shadow:0 0 0 32px rgba(53,208,194,.035),0 0 0 64px rgba(53,208,194,.025)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed rgba(255,255,255,.18);border-radius:50%;inset:28px}.orbit:after{inset:62px;border-style:solid;border-color:rgba(78,131,255,.35)}.core{width:112px;height:112px;border-radius:32px;background:linear-gradient(145deg,var(--cyan),#288eaa);display:grid;place-items:center;color:#092031;font:800 2.2rem Manrope;box-shadow:0 20px 50px #35d0c233;z-index:1}.float-chip{position:absolute;background:#1b304c;border:1px solid #344965;border-radius:14px;padding:10px 14px;color:#dce8f6;font-size:.8rem;box-shadow:var(--shadow)}.chip-one{top:34px;right:-8px}.chip-two{bottom:34px;left:-15px}.chip-three{bottom:2px;right:22px}
+.quick-stats{position:relative;z-index:2;margin-top:-28px}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);background:white;border-radius:18px;box-shadow:var(--shadow);padding:24px 12px}.stat{text-align:center;padding:5px 12px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font:800 1.55rem Manrope;color:#14243a}.stat span{font-size:.82rem;color:var(--muted)}
+section{padding:86px 0}.section-kicker{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#168e8a;font-weight:800;margin-bottom:10px}.section-title{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.05em;margin:0 0 14px;color:#14243a}.section-intro{max-width:700px;color:var(--muted);margin:0 0 38px}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:start}.about-copy p{color:#526176;margin:0 0 17px}.info-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:var(--shadow)}.info-card h3{font-size:1.05rem;margin:0 0 15px}.fact{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem}.fact:last-child{border:0}.fact span:first-child{color:var(--muted)}.fact strong{text-align:right}
+.dark-section{background:var(--navy);color:white}.dark-section .section-title{color:white}.dark-section .section-intro{color:#aab9cc}
+.timeline{max-width:900px;border-left:1px solid #38506b;margin-left:8px;padding-left:30px}.experience{position:relative;padding:0 0 38px}.experience:last-child{padding-bottom:0}.experience:before{content:"";position:absolute;left:-37px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #35d0c21c}.date{color:var(--cyan);font-size:.82rem;font-weight:700;letter-spacing:.04em}.experience h3{font-size:1.2rem;margin:7px 0 4px}.org{color:#aebdd0;font-size:.92rem;margin-bottom:13px}.experience ul{margin:0;padding-left:19px;color:#c2cede;font-size:.92rem}.experience li{padding:3px 0}
+.program-grid,.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.program-card,.project-card{background:white;border:1px solid var(--line);border-radius:17px;padding:24px;transition:.22s}.program-card:hover,.project-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c5d9e9}.icon-box{width:46px;height:46px;border-radius:13px;background:#e8f8f6;color:#168e8a;display:grid;place-items:center;font-size:1.25rem;margin-bottom:17px}.program-card h3,.project-card h3{font-size:1.08rem;margin:0 0 8px}.program-card p,.project-card p{margin:0;color:var(--muted);font-size:.92rem}.project-card .tag{font-size:.75rem;color:#168e8a;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin-bottom:9px}
+.skills-wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.skill-panel{background:#172943;border:1px solid #2a405c;border-radius:17px;padding:23px}.skill-panel h3{font-size:1rem;margin:0 0 16px;color:white}.tags{display:flex;flex-wrap:wrap;gap:9px}.tag-pill{font-size:.82rem;color:#c8d5e5;background:#203754;border:1px solid #344d6b;border-radius:999px;padding:7px 12px}
+.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.edu-item{padding:17px 0;border-bottom:1px solid var(--line)}.edu-item h3{font-size:1rem;margin:0 0 5px}.edu-item p{margin:0;color:var(--muted);font-size:.9rem}.certificate{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}.certificate h3{font-size:.96rem;margin:0 0 4px}.certificate p{margin:0;color:var(--muted);font-size:.85rem}.certificate time{color:#168e8a;font-size:.8rem;white-space:nowrap;font-weight:700}
+.contact-section{background:linear-gradient(135deg,#10213a,#142e49);color:white}.contact-section .section-title{color:white}.contact-section .section-intro{color:#b1c0d2}.contact-card{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#1a304c;border:1px solid #38516d;border-radius:20px;overflow:hidden}.contact-item{padding:23px 26px;border-bottom:1px solid #38516d}.contact-item:nth-child(odd){border-right:1px solid #38516d}.contact-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--cyan);font-weight:800}.contact-value{margin-top:6px;color:white;overflow-wrap:anywhere}.contact-value a:hover{color:var(--cyan)}.contact-note{color:#aab9cc;font-size:.88rem;margin-top:20px}
+footer{background:#08111f;color:#8292a8;padding:26px 0;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#0b1424;padding:20px 24px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #2a3a50}.nav-links.open{display:flex}.menu-btn{display:block}.hero{padding:75px 0 75px}.hero-grid{grid-template-columns:1fr;gap:20px}.visual{min-height:260px;max-width:400px;width:100%;margin:auto}.orbit{width:230px;height:230px}.core{width:90px;height:90px;font-size:1.8rem}.about-grid{grid-template-columns:1fr;gap:25px}.stats-grid{grid-template-columns:repeat(2,1fr);gap:15px}.stat:nth-child(2){border:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line);padding-bottom:15px}.stat:nth-child(n+3){padding-top:15px}.education-grid{grid-template-columns:1fr;gap:25px}}
+@media(max-width:560px){.container{width:min(100% - 32px,1120px)}section{padding:65px 0}.hero{padding:62px 0 70px}h1{font-size:2.75rem}.hero-role{font-size:1.05rem}.hero-copy{font-size:.96rem}.hero-meta{gap:10px 17px}.program-grid,.project-grid,.skills-wrap{grid-template-columns:1fr}.contact-card{grid-template-columns:1fr}.contact-item:nth-child(odd){border-right:0}.contact-item:last-child{border-bottom:0}.certificate{display:block}.certificate time{display:block;margin-top:6px}.float-chip{font-size:.72rem}.chip-one{right:-3px}.chip-two{left:-4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="navbar">
+ <div class="container nav-inner">
+  <a class="brand" href="#home">CHARLES<span>.</span>KIHIA</a>
+  <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false" onclick="const n=document.querySelector('.nav-links');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+  <div class="nav-links">
+   <a href="#about">About</a><a href="#experience">Experience</a><a href="#training">Training</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Contact me ↗</a>
+  </div>
+ </div>
+</nav>
+<header class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">ICT Assistant III · Digital Support & Training</div>
+   <h1>Charles Kihia <span>Chege</span></h1>
+   <div class="hero-role">Technology support. Digital skills. Community impact.</div>
+   <p class="hero-copy">I am an ICT professional supporting technology operations at Limuru ICT Hub. My work combines hands-on technical support, network and device maintenance, digital-literacy training, and helping people access essential online services.</p>
+   <div class="hero-actions"><a class="btn btn-primary" href="#contact">Let’s connect <span>↗</span></a><a class="btn btn-outline" href="#experience">Explore my experience ↓</a></div>
+   <div class="hero-meta"><span><strong>Based in</strong> Limuru, Kenya</span><span><strong>Current role</strong> ICT Assistant III</span><span><strong>Founder</strong> Charlok Networks</span></div>
+  </div>
+  <div class="visual" aria-label="Technology network illustration">
+   <div class="orbit"><div class="core">CK</div><div class="float-chip chip-one">⌘ ICT Support</div><div class="float-chip chip-two">◎ Networking</div><div class="float-chip chip-three">✦ Digital skills</div></div>
+  </div>
+ </div>
+</header>
+<div class="container quick-stats">
+ <div class="stats-grid">
+  <div class="stat"><strong>7+</strong><span>Years of ICT experience</span></div>
+  <div class="stat"><strong>49</strong><span>Hub computers mapped</span></div>
+  <div class="stat"><strong>4</strong><span>Digital training areas</span></div>
+  <div class="stat"><strong>2026</strong><span>ICT Assistant III</span></div>
+ </div>
+</div>
+<main>
+<section id="about">
+ <div class="container">
+  <div class="section-kicker">A little about me</div><h2 class="section-title">Making technology work for people.</h2>
+  <p class="section-intro">A practical, service-oriented ICT professional with experience across technical support, customer service, training, and digital access.</p>
+  <div class="about-grid">
+   <div class="about-copy">
+    <p>I am an ambitious, reliable and goal-driven ICT professional with experience supporting end users, maintaining hardware and network infrastructure, and troubleshooting technical issues. I enjoy turning technical challenges into practical solutions and helping people use technology with confidence.</p>
+    <p>At Limuru ICT Hub, I support daily ICT operations while facilitating digital-literacy training for learners and community members. I also assist residents and small businesses in accessing government e-services and make sure shared technology resources remain available and reliable.</p>
+    <p>Alongside my ICT work, I have experience as a Content Writer and Evaluator, reviewing information for accuracy, clarity, relevance and quality. I am currently pursuing Computer Science studies to deepen my technical knowledge and grow professionally.</p>
+   </div>
+   <aside class="info-card"><h3>Professional snapshot</h3>
+    <div class="fact"><span>Current position</span><strong>ICT Assistant III</strong></div>
+    <div class="fact"><span>Workplace</span><strong>Limuru ICT Hub</strong></div>
+    <div class="fact"><span>Department</span><strong>State Department for ICT & Digital Economy</strong></div>
+    <div class="fact"><span>Location</span><strong>Limuru, Kenya</strong></div>
+    <div class="fact"><span>Business venture</span><strong>Charlok Networks</strong></div>
+   </aside>
+  </div>
+ </div>
+</section>
+<section class="dark-section" id="experience">
+ <div class="container">
+  <div class="section-kicker">Career journey</div><h2 class="section-title">Experience & responsibilities</h2>
+  <p class="section-intro">Roles that have shaped my practical approach to technology, service delivery and working with people.</p>
+  <div class="timeline">
+   <article class="experience"><div class="date">APRIL 2026 — PRESENT</div><h3>ICT Assistant III</h3><div class="org">State Department for ICT & Digital Economy · Limuru ICT Hub</div>
+    <ul>
+     <li>Maintain and troubleshoot hub computers, network connectivity and shared digital equipment to support reliable daily operations.</li>
+     <li>Facilitate digital-literacy training in Computer Essentials, Computer Operations, Networking & Setup, and Computer Repair & Maintenance.</li>
+     <li>Provide frontline technical support to hub visitors, local entrepreneurs and students.</li>
+     <li>Assist residents and small businesses in accessing e-Citizen, KRA, NTSA and other government e-services.</li>
+     <li>Perform routine system maintenance, software updates and basic network configuration.</li>
+     <li>Contributed to October 2026 computer mapping and CrowdStrike XDR endpoint-security deployment across 49 hub computers, documenting results and outstanding issues.</li>
+     <li>Support hub events, official communication, training records and digital-inclusion initiatives.</li>
+    </ul>
+   </article>
+   <article class="experience"><div class="date">JULY 2019 — APRIL 2026</div><h3>ICT Technician & Sales Representative</h3><div class="org">Bolymerp Solutions</div>
+    <ul>
+     <li>Supported customers with KRA, NTSA, NHIF, e-Citizen and other e-government services.</li>
+     <li>Troubleshot hardware, software, computer terminals and internet-connectivity issues.</li>
+     <li>Assisted customers with computer applications and internet use, and taught basic ICT concepts.</li>
+     <li>Monitored computer, media and printing equipment and supported day-to-day cybercafé operations.</li>
+     <li>Operated photo and video equipment and software; sold computer accessories, stationery and cyber-related goods.</li>
+    </ul>
+   </article>
+   <article class="experience"><div class="date">FREELANCE</div><h3>Content Writer & Evaluator</h3><div class="org">Independent</div>
+    <ul><li>Wrote and reviewed content for accuracy, clarity, relevance and compliance with guidelines.</li><li>Provided structured feedback and checked facts and source credibility.</li></ul>
+   </article>
+   <article class="experience"><div class="date">JANUARY 2017 — APRIL 2017</div><h3>Assistant Credit Manager · Internship</h3><div class="org">Othaya Farmers Cooperative Society</div>
+    <ul><li>Reviewed credit applications and records for accuracy and completeness.</li><li>Evaluated payment information and maintained customer account records.</li></ul>
+   </article>
+  </div>
+ </div>
+</section>
+<section id="training">
+ <div class="container">
+  <div class="section-kicker">Community impact</div><h2 class="section-title">Digital skills training</h2>
+  <p class="section-intro">At Limuru ICT Hub, I help learners build confidence and practical skills — from first contact with a computer to maintaining and connecting devices.</p>
+  <div class="program-grid">
+   <article class="program-card"><div class="icon-box">⌨</div><h3>Computer Essentials</h3><p>Keyboard and mouse skills, file management, operating-system basics and navigating a computer confidently.</p></article>
+   <article class="program-card"><div class="icon-box">▦</div><h3>Computer Operations</h3><p>Word processing, spreadsheets, presentations, printing and everyday productivity tasks.</p></article>
+   <article class="program-card"><div class="icon-box">⌘</div><h3>Networking & Setup</h3><p>Connecting devices, setting up basic networks and troubleshooting home and small-office connectivity.</p></article>
+   <article class="program-card"><div class="icon-box">⚙</div><h3>Computer Repair & Maintenance</h3><p>Diagnosing hardware faults, replacing components, installing operating systems and preventive maintenance.</p></article>
+  </div>
+ </div>
+</section>
+<section style="padding-top:0" id="projects">
+ <div class="container">
+  <div class="section-kicker">Selected work</div><h2 class="section-title">Projects & initiatives</h2>
+  <p class="section-intro">A selection of technical, training and community initiatives I have supported or been involved in.</p>
+  <div class="project-grid">
+   <article class="project-card"><div class="tag">Limuru ICT Hub · October 2026</div><h3>Computer mapping & CrowdStrike XDR deployment</h3></article>
+   <article class="project-card"><div class="tag">Technology exposure</div><h3>Huawei & Konza Technopolis learning visit</h3></article>
+   <article class="project-card"><div class="tag">ICT operations</div><h3>Network monitoring & speed-check tool</h3></article>
+   <article class="project-card"><div class="tag">Community training</div><h3>Free three-month digital literacy programme</h3></article>
+   <article class="project-card"><div class="tag">Business venture</div><h3>Charlok Networks</h3></article>
+   <article class="project-card"><div class="tag">Content creation</div><h3>Kurious Compass</h3></article>
+  </div>
+ </div>
+</section>
+<section class="dark-section" id="skills">
+ <div class="container">
+  <div class="section-kicker">What I bring</div><h2 class="section-title">Technical & professional skills</h2>
+  <p class="section-intro">A blend of practical technical capability, communication and user-focused support.</p>
+  <div class="skills-wrap">
+   <div class="skill-panel"><h3>Networking & hardware</h3><div class="tags"><span class="tag-pill">LAN & Wi-Fi setup</span><span class="tag-pill">Network troubleshooting</span><span class="tag-pill">Hardware/software support</span><span class="tag-pill">Preventive maintenance</span><span class="tag-pill">Performance monitoring</span><span class="tag-pill">CrowdStrike XDR</span><span class="tag-pill">Asset mapping</span><span class="tag-pill">CCTV installation</span></div></div>
+   <div class="skill-panel"><h3>Software & e-services</h3><div class="tags"><span class="tag-pill">Microsoft Office</span><span class="tag-pill">e-Citizen support</span><span class="tag-pill">KRA & NTSA platforms</span><span class="tag-pill">NHIF services</span><span class="tag-pill">Media equipment</span></div></div>
+   <div class="skill-panel"><h3>Training & communication</h3><div class="tags"><span class="tag-pill">Digital literacy facilitation</span><span class="tag-pill">Community facilitation</span><span class="tag-pill">Technical communication</span><span class="tag-pill">Report writing</span><span class="tag-pill">Leadership communication</span></div></div>
+   <div class="skill-panel"><h3>Content, service & languages</h3><div class="tags"><span class="tag-pill">Content writing & editing</span><span class="tag-pill">Quality evaluation</span><span class="tag-pill">Fact-checking</span><span class="tag-pill">Help-desk support</span><span class="tag-pill">Customer care & sales</span><span class="tag-pill">English</span><span class="tag-pill">Kiswahili</span><span class="tag-pill">Kikuyu</span></div></div>
+  </div>
+ </div>
+</section>
+<section id="education">
+ <div class="container">
+  <div class="section-kicker">Learning & development</div><h2 class="section-title">Education & certifications</h2>
+  <p class="section-intro">Continuing to strengthen my foundation in information technology and computer science.</p>
+  <div class="education-grid">
+   <div><h3>Education</h3>
+    <div class="edu-item"><h3>Associate of Science in Computer Science</h3><p>University of the People · 2026 — Present</p></div>
+    <div class="edu-item"><h3>Diploma in Information Communication Technology</h3><p>Mathenge Training College · 2016 — 2018</p></div>
+    <div class="edu-item"><h3>Kenya Certificate of Secondary Education</h3><p>Chinga Boys High School · 2012 — 2015</p></div>
+    <div class="edu-item"><h3>Kenya Certificate of Primary Education</h3><p>Kagioini Primary School · 2002 — 2011</p></div>
+    <div class="edu-item"><h3>Certificate in Computer Applications</h3></div>
+   </div>
+   <div><h3>Professional certificates</h3>
+    <div class="certificate"><div><h3>Communicating with Executives</h3><p>LinkedIn Learning · 0.5 PDUs</p></div><time>04 Dec 2026</time></div>
+    <div class="certificate"><div><h3>Practice Exam 2 for CompTIA Tech+ (FC0-U71)</h3><p>LinkedIn Learning</p></div><time>27 Oct 2026</time></div>
+    <div class="certificate"><div><h3>2D Animation Masterclass</h3><p>Africa Digital Media Institute · Sanara Creative Program</p></div><time>17 Sep 2026</time></div>
+    <div class="certificate"><div><h3>Learn-A-Thon 2025 — Learner Achievement Award</h3><p>Cisco Networking Academy</p></div><time>12 Dec 2025</time></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="contact-section" id="contact">
+ <div class="container">
+  <div class="section-kicker">Get in touch</div><h2 class="section-title">Let’s build something meaningful.</h2>
+  <p class="section-intro">For professional opportunities, ICT support, training collaborations or enquiries, feel free to reach out.</p>
+  <div class="contact-card">
+   <div class="contact-item"><div class="contact-label">Email</div><div class="contact-value"><a href="mailto:charleskihiac@gmail.com">charleskihiac@gmail.com</a></div></div>
+   <div class="contact-item"><div class="contact-label">Phone</div><div class="contact-value"><a href="tel:+254704963992">0704 963 992</a> / <a href="tel:+254790570041">0790 570 041</a></div></div>
+   <div class="contact-item"><div class="contact-label">Location / Postal address</div><div class="contact-value">Limuru, Kenya · P.O. Box 200-10204, Kiria-ini</div></div>
+   <div class="contact-item"><div class="contact-label">LinkedIn</div><div class="contact-value"><a href="https://www.linkedin.com/in/charles-chege-99b253389" target="_blank" rel="noopener">View my LinkedIn profile ↗</a></div></div>
+  </div>
+  <p class="contact-note">References available on request.</p>
+ </div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year">2026</span> Charles Kihia Chege. All rights reserved.</span><span>Designed with purpose · ICT & Digital Innovation</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.nav-links').classList.remove('open');document.querySelector('.menu-btn').setAttribute('aria-expanded','false')}));</script>
+</body>
+</html>
